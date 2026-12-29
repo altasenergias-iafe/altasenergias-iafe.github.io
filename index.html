@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5.4vw,64px);max-width:9.5em;margin-top:clamp(28px,7vh,80
 <g fill="#fff" font-size="24" font-weight="500"><text x="830" y="124" text-anchor="end">Fotón gamma</text><text x="850" y="690" text-anchor="middle">Tanques de agua</text></g>
 </svg>
 <div class="in">
-<nav aria-label="Secciones"><a href="#temas">Investigación</a><a href="#tesis">Tesis</a><a href="#equipo">Integrantes</a><a href="#publicaciones">Publicaciones</a><a href="#docencia">Docencia</a><a href="#contacto">Contacto</a></nav>
+<nav aria-label="Secciones"><a href="#equipo">Integrantes</a><a href="#temas">Investigación</a><a href="#tesis">Tesis</a><a href="#publicaciones">Publicaciones</a><a href="#docencia">Docencia</a><a href="#contacto">Contacto</a></nav>
 <h1>Astrofísica de Altas Energías</h1>
 <p>Somos un grupo de investigación del Instituto de Astronomía y Física del Espacio (IAFE). Estudiamos los fenómenos más energéticos del universo a través de la radiación y las partículas que llegan a la Tierra.</p>
 <a href="#tesis" style="display:inline-block;margin-top:8px;background:#fff;color:#1a2fb4;font-weight:700;text-decoration:none;padding:11px 20px">Ver temas de tesis</a>
@@ -51,8 +51,17 @@ h1{font-size:clamp(38px,5.4vw,64px);max-width:9.5em;margin-top:clamp(28px,7vh,80
 <input id="en" type="range" min="2" max="6" step="0.1" value="4.5"><p id="res"></p></div>
 </div></header>
 <main>
+<style>.det{background:var(--blue);color:#fff}.det ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px}.det h3{color:#fff}.det .nota{color:#dfe5ff}</style>
+<section class="det"><div class="in"><h2>Del cielo al detector</h2><ol>
+<li><h3>Llega el fotón</h3><p>Los rayos gamma son fotones de muy alta energía que, al no tener carga eléctrica, no son desviados por los campos magnéticos. Su dirección de llegada permite localizar la región del cielo de donde provienen.</p></li>
+<li><h3>Se crea un par</h3><p>Al interactuar con el campo eléctrico de un núcleo de la atmósfera, un fotón gamma puede producir un par electrón-positrón, iniciando una cascada de partículas.</p></li>
+<li><h3>Crece la cascada</h3><p>Los electrones emiten nuevos fotones por frenado y el proceso se repite hasta la energía crítica.</p></li>
+<li><h3>Brilla el agua</h3><p>Las partículas que atraviesan un tanque más rápido que la luz en el agua emiten luz Cherenkov.</p></li>
+</ol><p class="nota">La simulación de arriba usa el modelo de Heitler y una atmósfera isotérmica: es una primera aproximación, con valores orientativos.</p></div></section>
+<style>.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;margin-top:36px}.eq article{display:flex;flex-wrap:wrap;gap:24px}.eq img{width:165px;height:200px;object-fit:cover;flex:none;background:#3d62f2}.eq article>div{flex:1 1 200px}dl{margin:0}dt{color:var(--soft);font-size:15px}dd{margin:0 0 10px}</style>
+<section id="equipo"><div class="in"><h2>Integrantes</h2><div class="eq" id="eq"></div></div></section>
 <style>.temas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 48px;margin-top:36px}.temas div{border-top:3px solid var(--link);padding-top:16px}</style>
-<section id="temas"><div class="in"><h2>Líneas de investigación</h2>
+<section id="temas" style="padding-top:0"><div class="in"><h2>Líneas de investigación</h2>
 <p style="margin-top:20px;font-size:19px">Nuestras investigaciones se centran en el estudio de fuentes astrofísicas de altas energías, particularmente en la identificación y caracterización de fuentes de rayos gamma de origen desconocido y su posible asociación con objetos extragalácticos, como los núcleos galácticos activos (AGN). También trabajamos en rayos cósmicos y participamos en las colaboraciones SWGO y Pierre Auger.</p>
 <div class="temas">
 <div><h3>Fuentes de rayos gamma no identificadas</h3><p>Búsqueda y caracterización de posibles contrapartes de fuentes de rayos gamma detectadas por observatorios como Fermi-LAT, HAWC y LHAASO, con especial interés en aquellas ubicadas en regiones cercanas al plano galáctico, donde la elevada extinción y densidad estelar dificultan su identificación.</p></div>
@@ -77,17 +86,8 @@ h1{font-size:clamp(38px,5.4vw,64px);max-width:9.5em;margin-top:clamp(28px,7vh,80
 </ul></div></div>
 <h3 style="margin-top:32px">Becas del CONICET</h3><p>Si querés hacer un doctorado o un postdoctorado en el grupo, podemos presentar juntos el pedido de una beca doctoral o postdoctoral al CONICET. Las becas se asignan por concurso, en las fechas de cada convocatoria, así que conviene escribirnos con tiempo para preparar el plan de trabajo.</p>
 <p style="margin-top:28px"><b>¿Te interesa algún tema?</b> Escribinos a <a href="mailto:anapichel@iafe.uba.ar">anapichel@iafe.uba.ar</a> y contanos qué carrera hacés, en qué etapa estás y qué te gustaría investigar.</p></div></section>
-<style>.det{background:var(--blue);color:#fff}.det ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px}.det h3{color:#fff}.det .nota{color:#dfe5ff}</style>
-<section class="det"><div class="in"><h2>Del cielo al detector</h2><ol>
-<li><h3>Llega el fotón</h3><p>Los rayos gamma son fotones de muy alta energía que, al no tener carga eléctrica, no son desviados por los campos magnéticos. Su dirección de llegada permite localizar la región del cielo de donde provienen.</p></li>
-<li><h3>Se crea un par</h3><p>Al interactuar con el campo eléctrico de un núcleo de la atmósfera, un fotón gamma puede producir un par electrón-positrón, iniciando una cascada de partículas.</p></li>
-<li><h3>Crece la cascada</h3><p>Los electrones emiten nuevos fotones por frenado y el proceso se repite hasta la energía crítica.</p></li>
-<li><h3>Brilla el agua</h3><p>Las partículas que atraviesan un tanque más rápido que la luz en el agua emiten luz Cherenkov.</p></li>
-</ol><p class="nota">La simulación de arriba usa el modelo de Heitler y una atmósfera isotérmica: es una primera aproximación, con valores orientativos.</p></div></section>
-<style>.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;margin-top:36px}.eq article{display:flex;flex-wrap:wrap;gap:24px}.eq img{width:165px;height:200px;object-fit:cover;flex:none;background:#3d62f2}.eq article>div{flex:1 1 200px}dl{margin:0}dt{color:var(--soft);font-size:15px}dd{margin:0 0 10px}</style>
-<section id="equipo"><div class="in"><h2>Integrantes</h2><div class="eq" id="eq"></div></div></section>
 <style>.pub{border-top:3px solid var(--ink);margin-top:36px}.pub div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.pub b{font-size:22px}@media(max-width:500px){.pub div{grid-template-columns:minmax(0,1fr);gap:4px}}</style>
-<section id="publicaciones" style="padding-top:0"><div class="in"><h2>Publicaciones seleccionadas</h2><div class="pub" id="pub"></div><p style="margin-top:24px"><a href="https://scixplorer.org/search?p=1&amp;q=author%3A%22pichel%2C+A.%22&amp;sort=date+desc&amp;d=astrophysics">Ver más publicaciones en SciX</a></p></div></section>
+<section id="publicaciones"><div class="in"><h2>Publicaciones seleccionadas</h2><div class="pub" id="pub"></div><p style="margin-top:24px"><a href="https://scixplorer.org/search?p=1&amp;q=author%3A%22pichel%2C+A.%22&amp;sort=date+desc&amp;d=astrophysics">Ver más publicaciones en SciX</a></p></div></section>
 <style>.doc{background:light-dark(#e3e8ff,#141d52)}.doc .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px 64px}</style>
 <section id="docencia" class="doc"><div class="in"><div><h2>Docencia y divulgación</h2></div><div>
 <h3>Materias</h3><p>Ana Pichel dicta Física 1 y Física 2 para las carreras de Ingeniería de la Universidad Nacional de La Matanza (UNLaM).</p>
